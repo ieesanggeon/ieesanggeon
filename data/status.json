@@ -1,15 +1,23 @@
 {
   "level": 1,
-  "exp": 46,
+  "exp": 61,
   "max_exp": 100,
   "hp": 100,
   "max_hp": 100,
-  "gold": 33,
+  "gold": 68,
   "day": 1,
   "last_date": "2026-12-29",
-  "today_count": 1,
-  "inventory": [],
+  "today_count": 2,
+  "inventory": [
+    "전설의 10배속 개발자 안경"
+  ],
   "recent_logs": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "emoji": "🎁",
+      "detail": "길가에서 반짝이는 보물상자를 열었다. 새 아이템 **[전설의 10배속 개발자 안경]** 획득! (+15 EXP, +35G)"
+    },
     {
       "day": 1,
       "date": "2026-12-29",
