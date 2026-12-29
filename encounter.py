@@ -100,6 +100,8 @@ def default_status() -> dict:
         "max_hp": 100,
         "gold": 0,
         "day": 0,
+        "last_date": "",
+        "today_count": 0,
         "inventory": [],
         "recent_logs": [],
     }
@@ -322,8 +324,15 @@ def update_readme(status: dict, now: datetime) -> None:
 
 def main() -> None:
     now = datetime.now(KST)
+    today_str = now.strftime("%Y-%m-%d")
     status = load_status()
-    status["day"] += 1
+
+    if status.get("last_date") == today_str:
+        status["today_count"] = status.get("today_count", 1) + 1
+    else:
+        status["day"] += 1
+        status["last_date"] = today_str
+        status["today_count"] = 1
 
     emoji, short_title, detail = run_encounter(status)
     notes = check_level_and_hp(status)
@@ -333,7 +342,7 @@ def main() -> None:
         0,
         {
             "day": status["day"],
-            "date": now.strftime("%Y-%m-%d"),
+            "date": today_str,
             "emoji": emoji,
             "detail": full_detail,
         },
@@ -344,7 +353,7 @@ def main() -> None:
     append_monthly_log(now, status["day"], emoji, detail, notes)
     update_readme(status, now)
 
-    commit_msg = f"{emoji} [Day {status['day']}] {short_title}"
+    commit_msg = f"{emoji} [Day {status['day']} #{status['today_count']}] {short_title}"
     COMMIT_MSG_PATH.write_text(commit_msg, encoding="utf-8")
     print(commit_msg)
 

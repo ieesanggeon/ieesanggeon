@@ -21,15 +21,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Trigger Random Encounter
-        run: python encounter.py
-
-      - name: Commit and Push
+      - name: Trigger Daily Random Encounters & Commit
         run: |
-          COMMIT_MSG=$(cat .commit_msg)
-          rm -f .commit_msg
           git config --local user.name "ieesanggen"
           git config --local user.email "221000198+ieesanggeon@users.noreply.github.com"
-          git add README.md data/status.json logs/
-          git commit -m "$COMMIT_MSG"
+
+          for i in $(seq 1 8); do
+            python encounter.py
+            COMMIT_MSG=$(cat .commit_msg)
+            rm -f .commit_msg
+            git add README.md data/status.json logs/
+            git commit -m "$COMMIT_MSG"
+          done
+
           git push

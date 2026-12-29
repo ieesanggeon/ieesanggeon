@@ -6,6 +6,8 @@
   "max_hp": 100,
   "gold": 33,
   "day": 1,
+  "last_date": "2026-12-29",
+  "today_count": 1,
   "inventory": [],
   "recent_logs": [
     {
