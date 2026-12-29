@@ -1,18 +1,24 @@
 {
   "level": 2,
-  "exp": 43,
+  "exp": 58,
   "max_exp": 125,
-  "hp": 105,
+  "hp": 110,
   "max_hp": 110,
-  "gold": 125,
+  "gold": 130,
   "day": 1,
   "last_date": "2026-12-29",
-  "today_count": 6,
+  "today_count": 7,
   "inventory": [
     "전설의 10배속 개발자 안경",
     "자동 완성의 깃털펜"
   ],
   "recent_logs": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "emoji": "🌿",
+      "detail": "아무 일도 일어나지 않았다. 가끔은 이런 날도 좋다. (+15 EXP, +5G, +20 HP)"
+    },
     {
       "day": 1,
       "date": "2026-12-29",
