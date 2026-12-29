@@ -1,18 +1,24 @@
 {
   "level": 2,
-  "exp": 58,
+  "exp": 68,
   "max_exp": 125,
-  "hp": 110,
+  "hp": 92,
   "max_hp": 110,
   "gold": 130,
   "day": 1,
   "last_date": "2026-12-29",
-  "today_count": 7,
+  "today_count": 8,
   "inventory": [
     "전설의 10배속 개발자 안경",
     "자동 완성의 깃털펜"
   ],
   "recent_logs": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "emoji": "🏃",
+      "detail": "그림자 속의 **MemoryLeak**이(가) 나타났다! 러버덕에게 진지하게 설명했다... 하지만 통하지 않아 일단 도망쳤다. (+10 EXP, -18 HP)"
+    },
     {
       "day": 1,
       "date": "2026-12-29",
