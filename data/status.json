@@ -1,18 +1,24 @@
 {
-  "level": 1,
-  "exp": 94,
-  "max_exp": 100,
-  "hp": 83,
-  "max_hp": 100,
-  "gold": 89,
+  "level": 2,
+  "exp": 23,
+  "max_exp": 125,
+  "hp": 110,
+  "max_hp": 110,
+  "gold": 109,
   "day": 1,
   "last_date": "2026-12-29",
-  "today_count": 4,
+  "today_count": 5,
   "inventory": [
     "전설의 10배속 개발자 안경",
     "자동 완성의 깃털펜"
   ],
   "recent_logs": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "emoji": "⚔️",
+      "detail": "야생의 **NullPointerException**이(가) 나타났다! 일단 껐다가 다시 켰다. 치열한 승부 끝에 승리했다. (+29 EXP, +20G, -18 HP) / 🎉 **LEVEL UP!** Lv.2 (방랑하는 초보 모험가) 달성! (최대 HP 증가 & 전회복)"
+    },
     {
       "day": 1,
       "date": "2026-12-29",
