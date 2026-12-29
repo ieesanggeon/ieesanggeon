@@ -1,0 +1,35 @@
+name: Daily Random Encounter
+
+on:
+  schedule:
+    # UTC 00:17 = 한국 시간 매일 오전 9시 17분
+    - cron: '17 0 * * *'
+  workflow_dispatch: # GitHub Actions 탭에서 수동 실행 가능
+
+permissions:
+  contents: write
+
+jobs:
+  encounter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Trigger Random Encounter
+        run: python encounter.py
+
+      - name: Commit and Push
+        run: |
+          COMMIT_MSG=$(cat .commit_msg)
+          rm -f .commit_msg
+          git config --local user.name "ieesanggen"
+          git config --local user.email "221000198+ieesanggeon@users.noreply.github.com"
+          git add README.md data/status.json logs/
+          git commit -m "$COMMIT_MSG"
+          git push
