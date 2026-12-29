@@ -1,17 +1,23 @@
 {
   "level": 1,
-  "exp": 61,
+  "exp": 72,
   "max_exp": 100,
-  "hp": 100,
+  "hp": 83,
   "max_hp": 100,
   "gold": 68,
   "day": 1,
   "last_date": "2026-12-29",
-  "today_count": 2,
+  "today_count": 3,
   "inventory": [
     "전설의 10배속 개발자 안경"
   ],
   "recent_logs": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "emoji": "🏃",
+      "detail": "수상한 **캐시 불일치**이(가) 나타났다! console.log를 난사했다... 하지만 통하지 않아 일단 도망쳤다. (+11 EXP, -17 HP)"
+    },
     {
       "day": 1,
       "date": "2026-12-29",
